@@ -1,5 +1,10 @@
 # Fuseki with GeoSPARQL support
 
+> [!IMPORTANT]
+>
+> [KurrawongAI](https://kurrawong.ai)'s development of [Fuseki](https://jena.apache.org/documentation/fuseki2/) is now over at <https://github.com/Kurrawong/fuseki-container-image>.
+
+
 ## Docker image
 
 This Docker image is configured to have GeoSPARQL support.
